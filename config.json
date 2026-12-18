@@ -1,0 +1,19 @@
+{
+  "city": "Hyderabad",
+  "pincode": "500084",
+  "interval_minutes": 5,
+  "ntfy_topic": "",
+  "items": [
+    { "name": "Amazon.in - PS5 Slim", "type": "online", "url": "https://www.amazon.in/dp/B0GNMKL3VP" },
+    { "name": "Flipkart - PS5 Slim Disc", "type": "online", "url": "https://www.flipkart.com/sony-cfi-2008a01x-1024-gb/p/itm6227b49e2a7bb", "render": true },
+    { "name": "Flipkart - PS5 Slim Digital", "type": "online", "url": "https://flipkart.com/sony-playstation5-digital-slim-cfi-2008b01-1-tb/p/itmfb5be3687378c", "render": true },
+    { "name": "Reliance Digital - PS5 Slim Disc", "type": "online", "url": "https://www.reliancedigital.in/sony-playstation-ps5-slim-console/p/494410332", "render": true },
+    { "name": "Reliance Digital - PS5 Slim Digital", "type": "online", "url": "https://www.reliancedigital.in/sony-playstation-ps5-slim-digital-console/p/494410333", "render": true },
+    { "name": "Vijay Sales - PS5 Slim Disc (also store pickup)", "type": "online", "url": "https://www.vijaysales.com/p/227607/sony-playstation-5-slim-disc-edition", "render": true },
+    { "name": "Vijay Sales - PS5 Slim Digital (also store pickup)", "type": "online", "url": "https://www.vijaysales.com/p/260756/sony-playstation-5-digital-edition-slim-console-video-game", "render": true },
+    { "name": "Croma - PS5 Digital (older model page)", "type": "online", "url": "https://www.croma.com/sony-ps5-digital-edition-gaming-console-50668613-white-/p/265329", "render": true },
+    { "name": "Croma - PS5 Disc (older model page)", "type": "online", "url": "https://www.croma.com/sony-playstation-5-console-825-ssd-cfi-1208a-white-/p/267452", "render": true },
+    { "name": "Sony Center (ShopAtSC) - PS5", "type": "online", "url": "PASTE_PRODUCT_URL", "render": true },
+    { "name": "Games The Shop - PS5", "type": "online", "url": "PASTE_PRODUCT_URL" }
+  ]
+}
